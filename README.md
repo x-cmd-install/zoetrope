@@ -38,7 +38,7 @@ Total: **18,791** lines of code across **54** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,228 · **Forks**: 86 · **Open issues**: 8 · **Contributors**: 3
+- **Stars**: 1,227 · **Forks**: 86 · **Open issues**: 8 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **18,791** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 8 | 0 | 4 | 0 |
-| 90d | 2026-09-05 | 1 | 5 | 14 | 1 | 4 | 0 |
-| last180d | 2026-06-07 | 2 | 7 | 15 | 3 | 5 | 0 |
-| 360d | 2025-12-09 | 2 | 7 | 15 | 3 | 5 | 0 |
-| last720d | 2024-12-14 | 2 | 7 | 15 | 3 | 5 | 27 |
+| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 3 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 8 | 0 | 4 | 0 |
+| 90d | 2026-09-06 | 1 | 4 | 14 | 1 | 4 | 11 |
+| last180d | 2026-06-08 | 2 | 7 | 15 | 3 | 5 | 26 |
+| 360d | 2025-12-10 | 2 | 7 | 15 | 3 | 5 | 26 |
+| last720d | 2024-12-15 | 2 | 7 | 15 | 3 | 5 | 27 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zoetrope lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T13:29:58Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:12:16Z._
