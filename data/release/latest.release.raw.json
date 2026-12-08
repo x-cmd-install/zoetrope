@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1406018,
       "digest": "sha256:4b47f7b440a8314a18735a8964a5137ea3ea7c53bde5cca031cf8d1a4c15e413",
-      "download_count": 1922,
+      "download_count": 1942,
       "created_at": "2026-09-10T15:55:21Z",
       "updated_at": "2026-09-10T15:55:22Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 173,
       "digest": "sha256:9471f81f96ac5d00a8478bcc81e36b70ac621789aa72997fa046b46d6992783b",
-      "download_count": 101,
+      "download_count": 103,
       "created_at": "2026-09-10T15:55:20Z",
       "updated_at": "2026-09-10T15:55:20Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-apple-darwin.tar.gz.sha512"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1577398,
       "digest": "sha256:364142829c15beed1c81695b85433e3994fd8b5b2c49ccd326b3d4722e9f331b",
-      "download_count": 311,
+      "download_count": 329,
       "created_at": "2026-09-10T15:56:20Z",
       "updated_at": "2026-09-10T15:56:20Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:56f35280de322802cc2d1ef8f7d0c03ff1d93f14fb6a0c5688887c86262474a2",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-09-10T15:56:19Z",
       "updated_at": "2026-09-10T15:56:19Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-unknown-linux-musl.tar.gz.asc"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1457527,
       "digest": "sha256:920d506c081dfa621325e994ec45cf490f7572b371f39e56a87b4e8bb6caebd2",
-      "download_count": 293,
+      "download_count": 304,
       "created_at": "2026-09-10T15:56:10Z",
       "updated_at": "2026-09-10T15:56:10Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 265,
       "digest": "sha256:387b2792eb11c09eefd192fdb08f32cb04bdd083608cd489aaeccec278c7cf54",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-09-10T15:56:08Z",
       "updated_at": "2026-09-10T15:56:09Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-apple-darwin.tar.gz.asc"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1198173,
       "digest": "sha256:75c7477b3366a97337584d93cec1030b9fbea4c8fd0f8e0b8660be7d455f030c",
-      "download_count": 572,
+      "download_count": 587,
       "created_at": "2026-09-10T15:56:40Z",
       "updated_at": "2026-09-10T15:56:40Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1617533,
       "digest": "sha256:62e73697984c1228c55367a224598374a241d3638881af88949929ea33eb5bef",
-      "download_count": 1235,
+      "download_count": 1276,
       "created_at": "2026-09-10T15:55:58Z",
       "updated_at": "2026-09-10T15:55:58Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:5ac8117dd5a807db34015d2fff757bf544dfc6b35ad7c5562ac5a276bf4c019d",
-      "download_count": 65,
+      "download_count": 67,
       "created_at": "2026-09-10T15:55:57Z",
       "updated_at": "2026-09-10T15:55:58Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-unknown-linux-musl.tar.gz.asc"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 178,
       "digest": "sha256:e408f76769ee78a58e3c3cf67e1db1a6b2067f97a7de39877f664f6b17480991",
-      "download_count": 285,
+      "download_count": 289,
       "created_at": "2026-09-10T15:55:56Z",
       "updated_at": "2026-09-10T15:55:57Z",
       "browser_download_url": "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-unknown-linux-musl.tar.gz.sha512"
