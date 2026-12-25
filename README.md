@@ -14,13 +14,13 @@ x install zoetrope
 
 ## Code insight
 
-Total: **18,791** lines of code across **54** files in the top 5 languages.
+Total: **19,184** lines of code across **55** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,494 | 1,493 | 1,407 | 35 |
-| Yaml | 3,705 | 0 | 1,002 | 1 |
-| JavaScript | 437 | 177 | 46 | 5 |
+| Rust | 14,272 | 1,516 | 1,478 | 36 |
+| Yaml | 3,215 | 0 | 888 | 1 |
+| JavaScript | 436 | 177 | 46 | 5 |
 | Sh | 358 | 165 | 63 | 7 |
 | Svg | 326 | 62 | 11 | 6 |
 
@@ -33,27 +33,27 @@ Total: **18,791** lines of code across **54** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.0` (2026-09-10)
-- **Last commit**: 2026-09-11
+- **Last commit**: 2026-12-25
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 1,253 · **Forks**: 91 · **Open issues**: 8 · **Contributors**: 3
+- **Stars**: 1,253 · **Forks**: 92 · **Open issues**: 8 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 7 · **Open PRs**: 15 · **Closed issues**: 3 · **Open issues**: 5 · **Commits**: 27
+- **Releases**: 2 · **Merged PRs**: 12 · **Open PRs**: 10 · **Closed issues**: 4 · **Open issues**: 4 · **Commits**: 58
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 4 | 0 | 3 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 9 | 0 | 4 | 0 |
-| last180d | 2026-06-27 | 2 | 7 | 15 | 3 | 5 | 26 |
-| 360d | 2025-12-29 | 2 | 7 | 15 | 3 | 5 | 26 |
-| last720d | 2025-01-03 | 2 | 7 | 15 | 3 | 5 | 27 |
+| 30d | 2026-11-25 | 0 | 3 | 0 | 0 | 1 | 29 |
+| last60d | 2026-10-26 | 0 | 4 | 1 | 0 | 3 | 30 |
+| 90d | 2026-09-26 | 0 | 5 | 5 | 1 | 3 | 31 |
+| last180d | 2026-06-28 | 2 | 12 | 10 | 4 | 4 | 57 |
+| 360d | 2025-12-30 | 2 | 12 | 10 | 4 | 4 | 57 |
+| last720d | 2025-01-04 | 2 | 12 | 10 | 4 | 4 | 58 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zoetrope lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:01Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:01:49Z._
