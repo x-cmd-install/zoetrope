@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.
+Watch a Claude Code, Codex or pi session as a live flow graph, in your terminal or your browser.
 
 [![x-cmd/install — zoetrope Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/zoetrope.svg?lang=zh)](https://x-cmd.com/install/zoetrope)
 
@@ -14,15 +14,15 @@ x install zoetrope
 
 ## 代码洞察
 
-合计: **19,184** 行代码（覆盖前 5 种语言、共 **55** 个文件）。
+合计: **25,374** 行代码（覆盖前 5 种语言、共 **91** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 14,272 | 1,516 | 1,478 | 36 |
+| Rust | 19,211 | 1,682 | 1,840 | 46 |
 | Yaml | 3,215 | 0 | 888 | 1 |
-| JavaScript | 436 | 177 | 46 | 5 |
-| Sh | 358 | 165 | 63 | 7 |
-| Svg | 326 | 62 | 11 | 6 |
+| Json | 597 | 0 | 0 | 29 |
+| TypeScript | 579 | 89 | 63 | 9 |
+| JavaScript | 547 | 224 | 58 | 6 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install zoetrope
 ## 发布
 
 - **最新版本**: `v0.2.0` (2026-09-10)
-- **最近提交**: 2026-12-25
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 1,253 · **Fork**: 92 · **开放 issue**: 8 · **贡献者**: 4
+- **Star**: 1,255 · **Fork**: 92 · **开放 issue**: 8 · **贡献者**: 10
 
 ## 累计统计
 
-- **发布数**: 2 · **已合并 PR**: 12 · **开放 PR**: 10 · **已关闭 issue**: 4 · **开放 issue**: 4 · **提交数**: 58
+- **发布数**: 2 · **已合并 PR**: 30 · **开放 PR**: 3 · **已关闭 issue**: 6 · **开放 issue**: 2 · **提交数**: 85
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 0 | 0 | 1 | 29 |
-| last60d | 2026-10-26 | 0 | 4 | 1 | 0 | 3 | 30 |
-| 90d | 2026-09-26 | 0 | 5 | 5 | 1 | 3 | 31 |
-| last180d | 2026-06-28 | 2 | 12 | 10 | 4 | 4 | 57 |
-| 360d | 2025-12-30 | 2 | 12 | 10 | 4 | 4 | 57 |
-| last720d | 2025-01-04 | 2 | 12 | 10 | 4 | 4 | 58 |
+| 30d | 2026-11-27 | 0 | 19 | 0 | 1 | 0 | 54 |
+| last60d | 2026-10-28 | 0 | 20 | 1 | 2 | 1 | 55 |
+| 90d | 2026-09-28 | 0 | 23 | 1 | 3 | 1 | 57 |
+| last180d | 2026-06-30 | 2 | 30 | 3 | 6 | 2 | 84 |
+| 360d | 2026-01-01 | 2 | 30 | 3 | 6 | 2 | 84 |
+| last720d | 2025-01-06 | 2 | 30 | 3 | 6 | 2 | 85 |
 
 ## Release 资产
 
@@ -82,4 +82,4 @@ zoetrope 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:01:50Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:35:46Z._

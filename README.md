@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.
+Watch a Claude Code, Codex or pi session as a live flow graph, in your terminal or your browser.
 
 [![x-cmd/install — zoetrope Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/zoetrope.svg)](https://x-cmd.com/install/zoetrope)
 
@@ -14,15 +14,15 @@ x install zoetrope
 
 ## Code insight
 
-Total: **19,184** lines of code across **55** files in the top 5 languages.
+Total: **25,374** lines of code across **91** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,272 | 1,516 | 1,478 | 36 |
+| Rust | 19,211 | 1,682 | 1,840 | 46 |
 | Yaml | 3,215 | 0 | 888 | 1 |
-| JavaScript | 436 | 177 | 46 | 5 |
-| Sh | 358 | 165 | 63 | 7 |
-| Svg | 326 | 62 | 11 | 6 |
+| Json | 597 | 0 | 0 | 29 |
+| TypeScript | 579 | 89 | 63 | 9 |
+| JavaScript | 547 | 224 | 58 | 6 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **19,184** lines of code across **55** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.0` (2026-09-10)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 1,253 · **Forks**: 92 · **Open issues**: 8 · **Contributors**: 4
+- **Stars**: 1,255 · **Forks**: 92 · **Open issues**: 8 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 12 · **Open PRs**: 10 · **Closed issues**: 4 · **Open issues**: 4 · **Commits**: 58
+- **Releases**: 2 · **Merged PRs**: 30 · **Open PRs**: 3 · **Closed issues**: 6 · **Open issues**: 2 · **Commits**: 85
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 0 | 0 | 1 | 29 |
-| last60d | 2026-10-26 | 0 | 4 | 1 | 0 | 3 | 30 |
-| 90d | 2026-09-26 | 0 | 5 | 5 | 1 | 3 | 31 |
-| last180d | 2026-06-28 | 2 | 12 | 10 | 4 | 4 | 57 |
-| 360d | 2025-12-30 | 2 | 12 | 10 | 4 | 4 | 57 |
-| last720d | 2025-01-04 | 2 | 12 | 10 | 4 | 4 | 58 |
+| 30d | 2026-11-27 | 0 | 19 | 0 | 1 | 0 | 54 |
+| last60d | 2026-10-28 | 0 | 20 | 1 | 2 | 1 | 55 |
+| 90d | 2026-09-28 | 0 | 23 | 1 | 3 | 1 | 57 |
+| last180d | 2026-06-30 | 2 | 30 | 3 | 6 | 2 | 84 |
+| 360d | 2026-01-01 | 2 | 30 | 3 | 6 | 2 | 84 |
+| last720d | 2025-01-06 | 2 | 30 | 3 | 6 | 2 | 85 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zoetrope lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:01:49Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:35:45Z._
