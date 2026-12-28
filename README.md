@@ -14,11 +14,11 @@ x install zoetrope
 
 ## Code insight
 
-Total: **25,374** lines of code across **91** files in the top 5 languages.
+Total: **25,372** lines of code across **91** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 19,211 | 1,682 | 1,840 | 46 |
+| Rust | 19,209 | 1,682 | 1,840 | 46 |
 | Yaml | 3,215 | 0 | 888 | 1 |
 | Json | 597 | 0 | 0 | 29 |
 | TypeScript | 579 | 89 | 63 | 9 |
@@ -38,22 +38,22 @@ Total: **25,374** lines of code across **91** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,255 · **Forks**: 92 · **Open issues**: 8 · **Contributors**: 10
+- **Stars**: 1,256 · **Forks**: 92 · **Open issues**: 8 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 30 · **Open PRs**: 3 · **Closed issues**: 6 · **Open issues**: 2 · **Commits**: 85
+- **Releases**: 2 · **Merged PRs**: 31 · **Open PRs**: 3 · **Closed issues**: 6 · **Open issues**: 2 · **Commits**: 86
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 19 | 0 | 1 | 0 | 54 |
-| last60d | 2026-10-28 | 0 | 20 | 1 | 2 | 1 | 55 |
-| 90d | 2026-09-28 | 0 | 23 | 1 | 3 | 1 | 57 |
-| last180d | 2026-06-30 | 2 | 30 | 3 | 6 | 2 | 84 |
-| 360d | 2026-01-01 | 2 | 30 | 3 | 6 | 2 | 84 |
-| last720d | 2025-01-06 | 2 | 30 | 3 | 6 | 2 | 85 |
+| 30d | 2026-11-28 | 0 | 20 | 0 | 1 | 0 | 55 |
+| last60d | 2026-10-29 | 0 | 21 | 1 | 2 | 1 | 56 |
+| 90d | 2026-09-29 | 0 | 24 | 1 | 3 | 1 | 58 |
+| last180d | 2026-07-01 | 2 | 31 | 3 | 6 | 2 | 85 |
+| 360d | 2026-01-02 | 2 | 31 | 3 | 6 | 2 | 85 |
+| last720d | 2025-01-07 | 2 | 31 | 3 | 6 | 2 | 86 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zoetrope lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:35:45Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:44:46Z._
